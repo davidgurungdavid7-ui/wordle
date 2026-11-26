@@ -1,0 +1,157 @@
+
+.app {
+  width: min(100%, 560px);
+  margin: auto;
+  padding: 24px 16px;
+  text-align: center;
+}
+
+.header {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #ddd;
+}
+
+.header h1 {
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+
+.header p {
+  color: #666;
+}
+
+.game-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding-top: 26px;
+}
+
+.game-board {
+  display: grid;
+  gap: 6px;
+}
+
+.board-row {
+  display: grid;
+  grid-template-columns: repeat(5, 54px);
+  gap: 6px;
+}
+
+.tile {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #d3d6da;
+  border-radius: 4px;
+  background: white;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.tile.correct,
+.key.correct {
+  background: #6aaa64;
+  color: white;
+  border-color: #6aaa64;
+}
+
+.tile.present,
+.key.present {
+  background: #c9a43b;
+  color: white;
+  border-color: #c9a43b;
+}
+
+.tile.absent,
+.key.absent {
+  background: #787c80;
+  color: white;
+  border-color: #787c80;
+}
+
+.keyboard {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.key-row {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.key {
+  min-width: 30px;
+  height: 48px;
+  padding: 0 7px;
+  border: none;
+  border-radius: 5px;
+  background: #dfe1e5;
+  color: #202124;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.wide-key {
+  min-width: 58px;
+  font-size: 11px;
+}
+
+.animal-count {
+  color: #777;
+  font-size: 12px;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgb(0 0 0 / 45%);
+}
+
+.result-modal {
+  width: min(100%, 340px);
+  padding: 28px 22px;
+  border-radius: 10px;
+  background: white;
+}
+
+.restart-button {
+  padding: 11px 22px;
+  border: none;
+  border-radius: 6px;
+  background: #333;
+  color: white;
+  cursor: pointer;
+}
+
+.restart-button:hover {
+  background: #555;
+}
+
+@media (max-width: 390px) {
+  .board-row {
+    grid-template-columns: repeat(5, 48px);
+  }
+
+  .tile {
+    width: 48px;
+    height: 48px;
+  }
+
+  .key {
+    min-width: 26px;
+    padding: 0 5px;
+  }
+
+  .wide-key {
+    min-width: 48px;
+  }
+}
